@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 |
+| License | Apache License 2.0 |
 | Maps to | ISO/IEC 42001 |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -52,7 +52,7 @@ No external framework is required. Mapping establishes **interoperability, not a
 
 ## 7. Ownership and License
 
-ISO/IEC 42001 is external work. Its normative text and other protected content remain subject to applicable upstream rights and terms. This mapping is independently authored under **CC BY 4.0**, which applies only to original Proof Protocol material here. Protected normative text should not be copied into this repository without appropriate permission.
+ISO/IEC 42001 is external work. Its normative text and other protected content remain subject to applicable upstream rights and terms. This mapping is independently authored under **Apache License 2.0**, which applies only to original Proof Protocol material here. Protected normative text should not be copied into this repository without appropriate permission.
 
 ## 8. Versioning
 
@@ -60,4 +60,4 @@ This mapping is versioned independently of ISO/IEC 42001. Material upstream chan
 
 ---
 
-*Proof Protocol · proofprotocol.io · CC BY 4.0*
+*Proof Protocol · proofprotocol.io · Apache License 2.0*
