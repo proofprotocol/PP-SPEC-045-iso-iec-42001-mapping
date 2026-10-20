@@ -1,7 +1,7 @@
 # PP-SPEC-045: Proof Protocol Mapping to ISO/IEC 42001 AI Management Systems
 
 **Status:** DRAFT v0.1  
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-045-ISO-IEC-42001-Mapping.md`](./PP-SPEC-045-ISO-IEC-42001-Mapping.md)
