@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | ISO/IEC 42001 |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -60,4 +60,4 @@ This mapping is versioned independently of ISO/IEC 42001. Material upstream chan
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
