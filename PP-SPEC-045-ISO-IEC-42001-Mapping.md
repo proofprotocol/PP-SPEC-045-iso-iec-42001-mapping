@@ -1,11 +1,14 @@
 # PP-SPEC-045: Proof Protocol Mapping to ISO/IEC 42001 AI Management Systems
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | ISO/IEC 42001 |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -52,7 +55,7 @@ No external framework is required. Mapping establishes **interoperability, not a
 
 ## 7. Ownership and License
 
-ISO/IEC 42001 is external work. Its normative text and other protected content remain subject to applicable upstream rights and terms. This mapping is independently authored under **Apache License 2.0**, which applies only to original Proof Protocol material here. Protected normative text should not be copied into this repository without appropriate permission.
+ISO/IEC 42001 is external work. Its normative text and other protected content remain subject to applicable upstream rights and terms. This mapping is independently authored under **CC BY 4.0**, which applies only to original Proof Protocol material here. Protected normative text should not be copied into this repository without appropriate permission.
 
 ## 8. Versioning
 
